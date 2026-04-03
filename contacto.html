@@ -59,7 +59,12 @@
             <h2 style="margin-bottom: 8px;">Envíanos un mensaje</h2>
             <p style="color: var(--text-muted); margin-bottom: 32px;">Rellena el formulario y te responderemos en menos de 24 horas.</p>
 
-            <form name="contacto" method="POST" data-netlify="true">
+            <div id="form-success" style="display:none; background-color: #e8f4fd; border-radius: 12px; padding: 32px; text-align: center; margin-bottom: 24px;">
+              <i class="fa-solid fa-circle-check" style="font-size: 48px; color: #22c55e; margin-bottom: 16px; display: block;"></i>
+              <p style="font-size: 1.1rem; color: #1a1a2e; font-weight: 500; margin: 0;">¡Gracias por contactarnos! Hemos recibido tu mensaje y te responderemos pronto.</p>
+            </div>
+
+            <form id="contact-form" name="contacto" method="POST" data-netlify="true">
               <input type="hidden" name="form-name" value="contacto">
               <div class="form-group">
                 <label for="nombre">Nombre completo *</label>
