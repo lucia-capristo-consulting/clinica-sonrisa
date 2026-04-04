@@ -18,6 +18,30 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // Load prices from precios.json
+  const servicioCards = document.querySelectorAll('[data-servicio]');
+  if (servicioCards.length > 0) {
+    fetch('precios.json')
+      .then(res => res.json())
+      .then(data => {
+        data.servicios.forEach(servicio => {
+          const card = document.querySelector(`[data-servicio="${servicio.id}"]`);
+          if (!card) return;
+          const priceEl = card.querySelector('.price');
+          if (!priceEl) return;
+          if (servicio.precio !== null) {
+            const precioFormateado = servicio.precio.toLocaleString('es-ES');
+            priceEl.textContent = servicio.formato.replace('{precio}', precioFormateado);
+          } else {
+            priceEl.textContent = servicio.formato;
+          }
+        });
+      })
+      .catch(() => {
+        // Keep the static prices in the HTML as fallback
+      });
+  }
+
   // Header shadow on scroll
   const header = document.querySelector('.header');
   window.addEventListener('scroll', () => {

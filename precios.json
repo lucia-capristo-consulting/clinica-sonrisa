@@ -1,0 +1,46 @@
+{
+  "servicios": [
+    {
+      "id": "odontologia-general",
+      "nombre": "Odontología General",
+      "precio": 30,
+      "formato": "Desde {precio} €",
+      "vigencia": "2026-04-01"
+    },
+    {
+      "id": "ortodoncia",
+      "nombre": "Ortodoncia",
+      "precio": 1400,
+      "formato": "Desde {precio} €",
+      "vigencia": "2026-04-04"
+    },
+    {
+      "id": "implantes-dentales",
+      "nombre": "Implantes Dentales",
+      "precio": 800,
+      "formato": "Desde {precio} € por pieza",
+      "vigencia": "2026-04-01"
+    },
+    {
+      "id": "blanqueamiento-dental",
+      "nombre": "Blanqueamiento Dental",
+      "precio": 250,
+      "formato": "Desde {precio} €",
+      "vigencia": "2026-04-04"
+    },
+    {
+      "id": "odontopediatria",
+      "nombre": "Odontopediatría",
+      "precio": 25,
+      "formato": "Desde {precio} € · Primera visita gratis",
+      "vigencia": "2026-04-01"
+    },
+    {
+      "id": "urgencias-dentales",
+      "nombre": "Urgencias Dentales",
+      "precio": null,
+      "formato": "Consultar precio",
+      "vigencia": "2026-04-01"
+    }
+  ]
+}
