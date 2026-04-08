@@ -647,6 +647,13 @@ img {
   font-size: 1.02rem;
 }
 
+.about-story .about-image {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
 .about-story .image-placeholder {
   width: 100%;
   height: 380px;
@@ -905,11 +912,19 @@ img {
 }
 
 .blog-card-image {
-  height: 200px;
+  width: 100%;
+  aspect-ratio: 3 / 2;
   background: linear-gradient(135deg, #DBEAFE, #CFFAFE);
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: hidden;
+}
+
+.blog-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .blog-card-image i {
